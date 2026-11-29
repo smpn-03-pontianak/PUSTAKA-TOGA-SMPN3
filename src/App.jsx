@@ -347,7 +347,11 @@ const AdminRichEditor = ({ label, value, onChange, minHeight = "80px" }) => {
 };
 
 const HeroPhotoSlider = () => {
-  const photos = ["1.jpeg", "galeri-1.jpeg", "galeri-2.jpeg", "galeri-3.jpeg", "33.jpeg", "hero-toga.jpeg"];
+  const photos = ["1.jpeg", "galeri-1.jpeg", "galeri-2.jpeg", "galeri-3.jpeg", "33.jpeg", "hero-toga.jpeg",
+    "aktivitas-8.jpeg",
+    "aktivitas-8b.jpeg",
+    "aktivitas-8c.jpeg"
+  ];
   const [currentIdx, setCurrentIdx] = useState(0);
 
   useEffect(() => {
